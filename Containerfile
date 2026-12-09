@@ -15,8 +15,8 @@ RUN apt-get update \
  && rm -rf /var/lib/apt/lists/*
 
 # renovate: datasource=github-release-attachments depName=doitsujin/dxvk
-ARG DXVK_VERSION=v3.2
-ARG DXVK_SHA256=17449ed21602377971289eb2984750699825ac1bac3bbfa2426b2bba0f355692
+ARG DXVK_VERSION=v3.2.1
+ARG DXVK_SHA256=18798917339c189a6b310f7f72a52fb85bbffc3b2c947b7934b5d271e522405c
 # renovate: datasource=github-release-attachments depName=ValveResourceFormat/ValveResourceFormat
 ARG S2V_VERSION=21.2
 ARG S2V_SHA256=e097d2d69854fa28d2ae7bd3698de23fc922f64a89037abedb3ed8b34527f8ba
